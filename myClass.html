@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>이번 학기 시간표</title>
+</head>
+<body>
+
+    <h1>📅 이번 학기 나의 시간표</h1>
+    <hr>
+
+    <!-- border="1"을 주어야 표의 테두리가 깔끔하게 보입니다. -->
+    <table border="1" cellpadding="10" cellspacing="0">
+        <thead>
+            <tr bgcolor="#eeeeee">
+                <th>교시 / 시간</th>
+                <th>월요일</th>
+                <th>화요일</th>
+                <th>수요일</th>
+                <th>목요일</th>
+                <th>금요일</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- 1교시 -->
+            <tr>
+                <td><strong>1교시</strong><br>(09:00 - 10:00)</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+
+            <!-- 2교시 & 3교시 (2시간 연강 예시) -->
+            <tr>
+                <td><strong>2교시</strong><br>(10:00 - 11:00)</td>
+                <!-- rowspan="2"를 쓰면 아래 셀과 세로로 합쳐집니다! -->
+                <td rowspan="2" bgcolor="#e8f4fd">공간정보공학 (전공)</td>
+                <td>-</td>
+                <td rowspan="2" bgcolor="#e8f4fd">공간정보공학 (전공)</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td><strong>3교시</strong><br>(11:00 - 12:00)</td>
+                <!-- 월요일, 수요일은 위에서 합쳐졌으니 여기선 적지 않습니다 -->
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+
+            <!-- 점심시간 (가로 전체 병합 예시) -->
+            <tr align="center" bgcolor="#f9f9f9">
+                <td><strong>점심시간</strong><br>(12:00 - 13:00)</td>
+                <!-- colspan="5"를 쓰면 가로로 5칸을 한 번에 합칩니다! -->
+                <td colspan="5">✨ 맛있는 점심 시간 ✨</td>
+            </tr>
+
+            <!-- 4교시 & 5교시 -->
+            <tr>
+                <td><strong>4교시</strong><br>(13:00 - 14:00)</td>
+                <td>-</td>
+                <td rowspan="2" bgcolor="#fdf3e8">데이터분석실습</td>
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+            <tr>
+                <td><strong>5교시</strong><br>(14:00 - 15:00)</td>
+                <td>-</td>
+                <!-- 화요일은 위에서 합쳐졌으니 건너뜁니다 -->
+                <td>-</td>
+                <td>-</td>
+                <td>-</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
